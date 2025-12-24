@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Sekuya&display=swap" rel="stylesheet" >
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+</head>
+<body>
+    <h1 class="h" style="text-align: center;">SIGNUP</h1>
+    <p class="para1">Signup to Continue</p>
+    <form class="form">
+        <input type="text" name="username" placeholder="username">
+        <br>
+        <br>
+        <input type="email"  name="email" placeholder="email">
+        <br>
+        <br>
+        <input type="text" name="passwords" placeholder="password">
+        <br>
+        <br>
+        <input type="text" name="confirm passwords" placeholder="confirm password">
+        <br>
+    </form>
+    <br>
+    <p class="para">Learn more By signing up, you agree to our Terms, Privacy Policy and Cookies Policy.</p>
+    <br>
+    <a href="/html/login.html" class="signup" >Login</a>
+    <br>
+    <form class="check">
+        <input type="checkbox" class="check" id="agree" name="agree">
+        <label for="agree" class="check">I agree</label>
+        <br>
+        <button type="submit" class="btn btn-primary mt-3">submit</button>
+    </form>
+    <script src="/js/signup.js"></script>
+</body>
+<style>
+    .para1,.form,.head,.para,.check,.h1{
+        text-align: center;
+        color: navy;
+    }
+    .signup{
+        display: block;
+        text-align: center;
+    }
+</style>
+</html>

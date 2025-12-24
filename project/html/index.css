@@ -1,0 +1,7 @@
+@media (max-width: 40px)
+{
+    body{
+        background-color: lightblue;
+        color: darkblue;
+    }
+}

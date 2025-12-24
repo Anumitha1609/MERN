@@ -1,0 +1,192 @@
+/* Reset basics */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body layout */
+body {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f0f4ff;
+  color: #333;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #1a3e8c;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sidebar h2 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chef-icon {
+  font-size: 30px;
+  color: #4a90e2;
+}
+
+.sidebar a {
+  color: #d0d9f7;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 0;
+  transition: color 0.3s ease;
+}
+
+.sidebar a:hover {
+  color: #4a90e2;
+}
+
+.btn.contact-btn {
+  background-color: #4a90e2;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+  margin-top: auto;
+}
+
+.btn.contact-btn:hover {
+  background-color: #357abd;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 40px;
+}
+
+.content h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 18px;
+  font-weight: 600;
+  color: #4a90e2;
+  margin-bottom: 20px;
+}
+
+.desc {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Login/Signup box */
+.login-box {
+  background-color: white;
+  max-width: 400px;
+  padding: 30px 25px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #1a3e8c;
+}
+
+/* Form labels */
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #1a3e8c;
+}
+
+/* Input fields */
+form input[type="email"], form input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1.8px solid #aac1f7;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+form input[type="email"]:focus, form input[type="password"]:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+/* Submit button */
+.login-submit {
+  width: 100%;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-submit:hover {
+  background-color: #357abd;
+}
+
+/* Signup text */
+.signup {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signup a {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup a:hover {
+  text-decoration: underline;
+}
+
+/* Round image on login */
+.round-img {
+  margin-top: 30px;
+  max-width: 100%;
+  border-radius: 50%;
+  display: block;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 15px;
+  }
+  .content {
+    padding: 20px;
+  }
+  .login-box {
+    margin: 0 auto;
+  }
+}
